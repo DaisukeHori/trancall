@@ -17,7 +17,7 @@
     "@livekit/rtc-node": "^0.13.5",
     "@trancall/shared-kernel": "workspace:*",
     "livekit-server-sdk": "^2.13.0",
-    "ws": "^8.18.0",
+    "ws": "^8.23.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
