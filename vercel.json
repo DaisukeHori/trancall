@@ -1,7 +1,7 @@
 {
   "version": 2,
   "framework": null,
-  "buildCommand": "pnpm --filter @trancall/app-server build",
+  "buildCommand": "pnpm --filter @trancall/app-server... build",
   "installCommand": "pnpm install --frozen-lockfile",
   "outputDirectory": "public",
   "functions": {
