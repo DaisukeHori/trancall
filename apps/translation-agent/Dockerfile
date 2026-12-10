@@ -6,10 +6,10 @@
 # ============================================================================
 # Stage 1: ビルダー
 # ============================================================================
-FROM node:22-bookworm AS builder
+FROM node:26-bookworm AS builder
 
 # pnpm を corepack 経由で有効化（公式推奨）
-RUN corepack enable && corepack prepare pnpm@9 --activate
+RUN npm install -g pnpm@9.15.0
 
 WORKDIR /workspace
 
@@ -42,9 +42,9 @@ RUN pnpm --filter=@trancall/app-translation-agent... build
 # ============================================================================
 # Stage 2: ランナー
 # ============================================================================
-FROM node:22-bookworm-slim AS runner
+FROM node:26-bookworm-slim AS runner
 
-RUN corepack enable && corepack prepare pnpm@9 --activate
+RUN npm install -g pnpm@9.15.0
 
 WORKDIR /app
 
